@@ -66,7 +66,7 @@ Ou double-cliquez simplement sur `test_api.html`
 curl -X POST http://localhost:8080/get_web_context \
   -H "Content-Type: application/json" \
   -d '{
-    "topic": "scala zio docker",
+    "topic": "zio http fullstack",
     "max_sites": 1
   }'
 ```
@@ -79,8 +79,8 @@ curl -X POST http://localhost:8080/get_web_context \
   "sites_found": 1,
   "sites": [
     {
-      "url": "https://zio.dev/guides/tutorials/deploy-a-zio-application-using-docker/",
-      "content": "### Tutorial: How to Deploy a ZIO Application Using Docker?\n\n#### Introduction\n\nDocker is a tool that allows us to package..."
+      "url": "url ...",
+      "content": "## some makdown ..."
     }
   ]
 }
