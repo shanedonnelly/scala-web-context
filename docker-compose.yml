@@ -1,0 +1,23 @@
+services:
+  openserp:
+    image: karust/openserp
+    container_name: openserp
+    command: serve -a 0.0.0.0 -p 7000
+    ports:
+      - "7000:7000"
+    networks:
+      - webcontext-network
+
+  webcontext:
+    build: .
+    container_name: webcontext
+    ports:
+      - "8080:8080"
+    depends_on:
+      - openserp
+    networks:
+      - webcontext-network
+
+networks:
+  webcontext-network:
+    driver: bridge

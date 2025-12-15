@@ -1,0 +1,9 @@
+target/
+project/target/
+.bsp/
+.idea/
+*.log
+test.md
+text.txt
+*.md
+!README.md

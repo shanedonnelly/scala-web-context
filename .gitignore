@@ -1,0 +1,53 @@
+# =========================
+# Scala / sbt
+# =========================
+target/
+project/target/
+project/project/
+*.class
+*.log
+
+# sbt / BSP / Metals
+.bsp/
+.metals/
+.vscode/
+.idea/
+*.iml
+
+# Scala worksheets / temp
+*.sc
+*.scala.bk
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# =========================
+# Docker
+# =========================
+# (garder Dockerfile et docker-compose.yml)
+*.env
+
+# =========================
+# Tests / Reports
+# =========================
+coverage/
+.coverage
+scalac-coverage-data/
+
+# =========================
+# Caches divers
+# =========================
+.cache/
+.tmp/
+
+# =========================
+# Logs applicatifs
+# =========================
+logs/
+*.out
